@@ -30,7 +30,7 @@ VotingClassifier combining:. Logistic Regression, Random Forest, XGBoost, LightG
 It also involved a threshold optimization using F1 Score and a AUC-PR Curve Evaluation
 PostgreSQL integration was used  with credentials managed securely using a .env file
 
-The model had a final f1-score of 0.62 which made it effective given how imbalanced the dataset was, the model may be improved by using hyperparameter tuning using 
+The final model has an F1-score of 0.48 (recall 0.52, precision 0.45, PR AUC 0.46). The `duration` column is excluded because the call length is only known after the call, so including it overstates performance. On this imbalanced data there is room to improve, for example by using hyperparameter tuning using 
 GridSearchCV
 
 
